@@ -65,7 +65,23 @@ Persaingannya cukup berat. Saat gua cek, hasil pencarian diisi marketplace dan m
 
 Di sisi teknis, gua atur sendiri title, meta description, dan canonical. Alasan lengkapnya ada di tulisan [kenapa gua bikin blog statis](https://notes.fakrul.dev/kenapa-bikin-blog-statis/).
 
-[Hasil Yoast SEO](/img/kahf-yoast.png)
+<a href="/img/kahf-yoast.png" onclick="event.preventDefault();document.getElementById('hasil-yoast').showModal()">Hasil Yoast SEO</a>
+
+<dialog id="hasil-yoast" style="border:none;border-radius:16px;padding:0;max-width:min(920px,94vw);max-height:92vh;background:#111;color:#fff">
+<div style="position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#111;z-index:2">
+<strong>Hasil Yoast SEO</strong>
+<button type="button" onclick="document.getElementById('hasil-yoast').close()" aria-label="Tutup" style="border:none;background:#fff;color:#111;border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer">×</button>
+</div>
+<div style="overflow:auto;max-height:calc(92vh - 60px);padding:0 16px 16px">
+<p>Analisis Yoast SEO di editor WordPress</p>
+<img src="/img/kahf-yoast.png" alt="Screenshot full page editor WordPress dengan analisis Yoast SEO hijau" style="width:100%;height:auto;display:block;border-radius:10px">
+<p style="margin-top:20px">Teks alternatif ketiga gambar</p>
+<img src="/img/kahf-alt-images.png" alt="Screenshot Teks Alternatif ketiga gambar parfum pria Kahf Revered Oud di Media Library WordPress" style="width:100%;height:auto;display:block;border-radius:10px">
+</div>
+</dialog>
+<script>
+document.getElementById('hasil-yoast').addEventListener('click',function(e){if(e.target===this)this.close()});
+</script>
 
 ## Strategi konten akhir tahun
 
@@ -92,4 +108,4 @@ Menurut gua, parfum pria Kahf Revered Oud layak dipromosikan di akhir tahun. Pas
 
 ---
 
-Ditulis oleh **Fakhrul Mukhlisin** · [Sistem Informasi UNPAM](https://sisteminformasi.unpam.ac.id) · [Rumah Entrepreneur](https://www.rumahentrepreneur.org) · [Hasil Yoast SEO](/img/kahf-yoast.png)
+Ditulis oleh **Fakhrul Mukhlisin** · [Sistem Informasi UNPAM](https://sisteminformasi.unpam.ac.id) · [Rumah Entrepreneur](https://www.rumahentrepreneur.org) · <a href="/img/kahf-yoast.png" onclick="event.preventDefault();document.getElementById('hasil-yoast').showModal()">Hasil Yoast SEO</a>
