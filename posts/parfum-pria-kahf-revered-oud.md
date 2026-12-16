@@ -92,4 +92,4 @@ Menurut gua, parfum pria Kahf Revered Oud layak dipromosikan di akhir tahun. Pas
 
 ---
 
-Ditulis oleh **Fakhrul Mukhlisin** · [Sistem Informasi UNPAM](https://sisteminformasi.unpam.ac.id) · [Rumah Entrepreneur](https://www.rumahentrepreneur.org)
+Ditulis oleh **Fakhrul Mukhlisin** · [Sistem Informasi UNPAM](https://sisteminformasi.unpam.ac.id) · [Rumah Entrepreneur](https://www.rumahentrepreneur.org) · [Hasil Yoast SEO](/img/kahf-yoast.png)
