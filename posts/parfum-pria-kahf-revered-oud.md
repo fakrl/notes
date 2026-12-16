@@ -12,7 +12,6 @@ Buat tugas SEO kali ini, gua riset parfum pria Kahf Revered Oud. Gua mahasiswa [
 
 Alasan milih produk ini simpel: akhir tahun adalah musim belanja dan tukar kado. Selain itu, Harbolnas 2026 digelar 10–16 Desember dengan [target transaksi Rp40 triliun](https://katadata.co.id/finansial/makro/6b135a0f92ae6/harbolnas-ditargetkan-rp-40-triliun-pemerintah-siapkan-stimulus-daya-beli).
 
-![Botol parfum pria Kahf Revered Oud](/img/kahf-featured.jpg)
 
 ## Kenapa pilih parfum pria?
 
