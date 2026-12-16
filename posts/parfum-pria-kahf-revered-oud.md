@@ -67,12 +67,17 @@ Di sisi teknis, gua atur sendiri title, meta description, dan canonical. Alasan 
 
 <a href="/img/kahf-yoast.png" onclick="event.preventDefault();document.getElementById('hasil-yoast').showModal()">Hasil Yoast SEO</a>
 
-<dialog id="hasil-yoast" style="border:none;border-radius:16px;padding:0;max-width:min(920px,94vw);max-height:92vh;background:#111;color:#fff">
+<dialog id="hasil-yoast" style="border:none;border-radius:16px;padding:0;width:min(920px,94vw);max-height:92vh;background:#111;color:#fff;margin:auto">
 <div style="position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#111;z-index:2">
 <strong>Hasil Yoast SEO</strong>
+<span style="display:flex;gap:8px;align-items:center;margin-left:auto;margin-right:12px">
+<button type="button" onclick="zoomYoast(-0.25)" aria-label="Zoom out" style="border:none;background:#fff;color:#111;border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer">−</button>
+<span id="yoast-zoom-label">100%</span>
+<button type="button" onclick="zoomYoast(0.25)" aria-label="Zoom in" style="border:none;background:#fff;color:#111;border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer">+</button>
+</span>
 <button type="button" onclick="document.getElementById('hasil-yoast').close()" aria-label="Tutup" style="border:none;background:#fff;color:#111;border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer">×</button>
 </div>
-<div style="overflow:auto;max-height:calc(92vh - 60px);padding:0 16px 16px">
+<div id="yoast-scroll" style="overflow:auto;max-height:calc(92vh - 60px);padding:0 16px 16px">
 <p>Analisis Yoast SEO di editor WordPress</p>
 <img src="/img/kahf-yoast.png" alt="Screenshot full page editor WordPress dengan analisis Yoast SEO hijau" style="width:100%;height:auto;display:block;border-radius:10px">
 <p style="margin-top:20px">Teks alternatif ketiga gambar</p>
@@ -81,6 +86,8 @@ Di sisi teknis, gua atur sendiri title, meta description, dan canonical. Alasan 
 </dialog>
 <script>
 document.getElementById('hasil-yoast').addEventListener('click',function(e){if(e.target===this)this.close()});
+var yoastZoom=1;
+function zoomYoast(d){yoastZoom=Math.min(3,Math.max(0.5,yoastZoom+d));document.querySelectorAll('#hasil-yoast img').forEach(function(im){im.style.width=(yoastZoom*100)+'%';im.style.maxWidth='none'});document.getElementById('yoast-zoom-label').textContent=Math.round(yoastZoom*100)+'%'}
 </script>
 
 ## Strategi konten akhir tahun
