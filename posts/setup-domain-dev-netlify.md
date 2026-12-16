@@ -3,6 +3,8 @@ title: Setup domain .dev gratis dari GitHub Student Pack ke Netlify
 description: Catatan pasang domain fakrul.dev dari Student Pack ke Netlify, termasuk DNS, HTTPS, dan Google Search Console.
 date: 2026-10-12
 tags: [domain, netlify, dns, seo]
+cover: /img/setup-domain-dev-netlify.webp
+coverAlt: Setup domain .dev gratis ke Netlify
 ---
 
 Catatan ini dari proses gua pasang `fakrul.dev` buat portfolio. Intinya ada tiga bagian: DNS, HTTPS, dan verifikasi Search Console.

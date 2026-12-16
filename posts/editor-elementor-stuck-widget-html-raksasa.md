@@ -3,6 +3,8 @@ title: Editor Elementor stuck gara-gara satu widget HTML raksasa
 description: Homepage gua stuck LOADING di Elementor, halaman lain normal. Biangnya satu widget HTML 49 ribu karakter yang isinya 9 section sekaligus.
 date: 2026-12-16T10:21:00+07:00
 tags: [wordpress, elementor]
+cover: /img/editor-elementor-stuck.webp
+coverAlt: Editor Elementor stuck LOADING
 ---
 
 halaman blog gua kebuka normal di elementor. homepage sama projects stuck loading, ditunggu 2 menit juga ga gerak. gua kira elementornya rusak, ternyata isinya yang keberatan.

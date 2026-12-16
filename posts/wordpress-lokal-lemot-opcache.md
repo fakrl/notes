@@ -3,6 +3,8 @@ title: WordPress lokal lemot? Cek OPcache dulu
 description: wp-admin gua putih terus pas nyiapin proyek UAS di Laragon. Ternyata OPcache-nya mati, bukan laptop gua yang ga kuat.
 date: 2026-12-16T10:20:00+07:00
 tags: [wordpress, laragon, php]
+cover: /img/wordpress-lokal-lemot-opcache.webp
+coverAlt: WordPress lokal lemot, OPcache mati
 ---
 
 kemarin gua nyiapin proyek uas wordpress di laragon. wp-admin putih terus, sekali klik nunggu belasan detik, kadang semenit. gua kira laptop gua yang udah ga kuat. ternyata bukan.

@@ -3,6 +3,8 @@ title: Kenapa gua bikin blog statis sendiri, bukan pakai Blogger
 description: Blogger gampang tapi layout dan SEO-nya terbatas. Ini alasan gua bikin blog statis sendiri dan apa yang gua dapat dari situ.
 date: 2026-10-13
 tags: [seo, blog, netlify]
+cover: /img/kenapa-bikin-blog-statis.webp
+coverAlt: Kenapa gua bikin blog statis sendiri
 ---
 
 Tugas SEO pertama gua jalan di Blogger. Cepat jadi, tapi dua hal bikin gua gerah: layout susah dikustom, dan banyak hal teknis SEO yang nggak bisa gua pegang.

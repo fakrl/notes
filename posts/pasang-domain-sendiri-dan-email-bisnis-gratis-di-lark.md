@@ -3,6 +3,8 @@ title: Pasang domain sendiri dan email bisnis gratis di Lark
 description: Pasang domain sendiri dan email bisnis gratis di Lark
 date: 2026-10-21
 tags: [domain, email, dns]
+cover: /img/pasang-domain-email-lark.webp
+coverAlt: Pasang domain sendiri dan email bisnis gratis di Lark
 ---
 
 ## Pasang Domain Sendiri dan Email Bisnis Gratis di Lark
